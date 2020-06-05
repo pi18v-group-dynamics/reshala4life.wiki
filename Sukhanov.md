@@ -1,4 +1,3 @@
-## Sukhanov
 # [Sukhanov Profile GitHub](https://github.com/dolphinANTONOV)
 ##  Роль в проекте:
 Руководитель группы, идейный вдохновитель, разработчик ПО.
