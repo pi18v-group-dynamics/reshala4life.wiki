@@ -1,5 +1,6 @@
 # Welcome to the reshala4life wiki!
 **Reshala — решает ваши проблемы!**
+***
 Will be created by [Stalnov Anton](https://github.com/Krouri), [Sukhanov Anton](https://github.com/dolphinANTONOV), [ Nesnov Alexander](https://github.com/aleteklas).
 # О проекте
 Проект представляет собой программное обеспечение решающее(находящее корни) СЛАУ матричного/табличного вида.
